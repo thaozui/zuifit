@@ -65,13 +65,13 @@ nav .lk{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
 .soft{background:var(--soft)}
 .head{max-width:44em;margin-bottom:32px}
 .head p{color:var(--mut);margin-top:12px;font-size:17px}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s;padding:0;margin:0;list-style:none}
-.steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 20px;counter-increment:s}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--pks);color:var(--pkd);font:800 19px "Bricolage Grotesque",sans-serif;margin-bottom:14px}
-.steps h3{font-size:18px;margin-bottom:6px}
-.steps p{color:var(--mut);font-size:15px}
-@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s;padding:0;margin:0;list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.steps li{padding:16px 18px;counter-increment:s;display:grid;grid-template-columns:28px 1fr;column-gap:12px;align-items:start}
+.steps li+li{border-left:1px solid var(--line)}
+.steps li::before{content:counter(s);grid-row:span 2;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--pks);color:var(--pkd);font:800 14px "Bricolage Grotesque",sans-serif}
+.steps h3{font-size:16px;line-height:1.3;margin:3px 0 2px}
+.steps p{color:var(--mut);font-size:14px;line-height:1.45}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:13px 16px}.steps li+li{border-left:0;border-top:1px solid var(--line)}}
 .fc-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .fc-nav{display:flex;gap:8px;margin-bottom:32px}
 .fc-nav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--pk);background:#fff;color:var(--pkd);font-size:24px;line-height:1;cursor:pointer}
