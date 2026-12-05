@@ -166,7 +166,6 @@ footer a{color:var(--mut)}
 
 <header class="band" id="top"><div class="wrap hero">
   <div class="txt">
-    <div class="slots"><span class="dot"></span><span id="slotTxt">Đang nhận học viên mới</span></div>
     <h1>Tập online <span class="nw">1-1</span> với Zui <span class="sub">Chị tập, em sửa form cho chị từng buổi</span></h1>
     <div class="flow">
       <p class="flow-t">Khoá 3 tháng</p>
@@ -391,7 +390,6 @@ footer a{color:var(--mut)}
     stripeCoach: "https://buy.stripe.com/8x23cvaAAddbec9gUPdAk00", // link cọc $68 dùng chung
     stripeVip: "https://buy.stripe.com/8x23cvaAAddbec9gUPdAk00",   // cùng 1 link, khách chọn gói ngay trên trang Stripe
     message: "https://ig.me/m/thao.zui", // link nhắn tin (IG hoặc m.me/tên-page)
-    slotsLeft: 3,      // số suất còn lại; để 0 nếu không muốn hiện
     reviews: []        // ảnh học viên: [{img:"data:image/jpeg;base64,...", text:"Chị Linh, sau 12 tuần"}]
   };
   /* =========================== */
@@ -430,7 +428,6 @@ footer a{color:var(--mut)}
     e.preventDefault();
     (id === "top" ? document.body : t).scrollIntoView({behavior: "smooth", block: "start"});
   }));
-  if (CONFIG.slotsLeft > 0) $("slotTxt").textContent = "Còn " + CONFIG.slotsLeft + " suất nhận học viên tháng này";
   if (CONFIG.reviews.length) {
     const box = $("rv");
     CONFIG.reviews.forEach(r => {
